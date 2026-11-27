@@ -1,6 +1,6 @@
 cask "safari-f12" do
-  version "0.1.7"
-  sha256 "ae5b7c434d459a0aa5c8e7fc5ce46037a52f0a0b1f5da836e0d5cefeb1102732"
+  version "0.1.8"
+  sha256 "b67c040704a9a75044eb706f4749a71436624f16771a4d2f58587e99360af3d4"
 
   url "https://github.com/rxliuli/safari-f12/releases/download/v#{version}/SafariF12-macos.dmg"
   name "SafariF12"
