@@ -1,6 +1,6 @@
 cask "window-resizer" do
-  version "0.3.3"
-  sha256 "5a65f580e8e644009b534553c3bffdf985781d7c200c558926ce7f42afc74ae7"
+  version "0.3.4"
+  sha256 "7ba023ed3d4e629835cf702992e82b1d80ab67025b7ed98b895eeae22a31fa42"
 
   url "https://github.com/rxliuli/window-resizer/releases/download/v#{version}/WindowResizer-macos.dmg"
   name "WindowResizer"
