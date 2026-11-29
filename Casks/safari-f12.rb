@@ -12,7 +12,7 @@ cask "safari-f12" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SafariF12.app"
 
