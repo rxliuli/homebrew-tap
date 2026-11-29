@@ -1,6 +1,6 @@
 cask "sim-drop" do
-  version "0.0.7"
-  sha256 "486f5451649874e6114da29862a9e2fe795c2f088a7fd5e41edf628e22af9278"
+  version "0.0.8"
+  sha256 "732448309cb4e6d337d8dfd3241302e7b8401cbf7c4983ab19e3312bc7faf0c0"
 
   url "https://github.com/rxliuli/sim-drop/releases/download/v#{version}/SimDrop-macos.dmg"
   name "SimDrop"
