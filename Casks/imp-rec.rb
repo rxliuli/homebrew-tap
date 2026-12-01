@@ -1,6 +1,6 @@
 cask "imp-rec" do
-  version "0.0.30"
-  sha256 "e56f101785db0609d0b52469a1f5a8716bb004471174c7b62f44c378b596e14a"
+  version "0.0.31"
+  sha256 "21218bbbc576e45f6cc21f737753fde2b6b2dcc5e6b3050a254c65f02a04a10f"
 
   url "https://github.com/rxliuli/imp-rec/releases/download/v#{version}/ImpRec-macos.dmg"
   name "ImpRec"
