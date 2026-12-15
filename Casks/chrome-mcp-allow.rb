@@ -1,6 +1,6 @@
 cask "chrome-mcp-allow" do
   version "0.0.1"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "cfa1342d1e069849c1569b111339e147780073641f3818e59c04d11cd93df3f8"
 
   url "https://github.com/rxliuli/chrome-mcp-allow/releases/download/v#{version}/ChromeMCPAllow-macos.dmg"
   name "Chrome MCP Allow"
