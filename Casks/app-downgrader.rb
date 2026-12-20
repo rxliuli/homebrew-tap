@@ -1,6 +1,6 @@
 cask "app-downgrader" do
-  version "0.0.18"
-  sha256 "bfe683ee46723a0d8212ffeb4086e6c5765930c45f80d1641ef1c99cd4c75714"
+  version "0.0.19"
+  sha256 "62c6c8a78e68ba3faa57bd48d3837b10f99ceedf7b61178073b6d4dc609df534"
 
   url "https://github.com/rxliuli/AppDowngrader/releases/download/v#{version}/AppDowngrader-macos.dmg"
   name "AppDowngrader"
