@@ -14,7 +14,7 @@ cask "chrome-mcp-allow" do
 
   depends_on macos: :ventura
 
-  app "ChromeMCPAllow.app"
+  app "Chrome MCP Allow.app"
 
   zap trash: [
     "~/Library/Application Support/ChromeMCPAllow",
